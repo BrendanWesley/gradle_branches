@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.*;
 public class Hello {
     @GetMapping("/hello")
     Public String hello(){
-        return "HELLO WORLD"
+        return "HELLO MOON AND WORLD"
     }
 	
 
